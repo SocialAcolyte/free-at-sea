@@ -1,4 +1,4 @@
-import{a as t,V as o,j as e}from"./three-DNVpuTFk.js";const a=8,i={uLights:{value:Array.from({length:a},()=>new e(0,0,0,1))},uLightCols:{value:Array.from({length:a},()=>new o)},uLightCount:{value:0},uLampShow:{value:0},uDark:{value:0},uFlash:{value:0},uFlashDir:{value:new t(1,0)}},l=`
+import{a as t,V as o,q as e}from"./three-DHIFUpHP.js";const a=8,i={uLights:{value:Array.from({length:a},()=>new e(0,0,0,1))},uLightCols:{value:Array.from({length:a},()=>new o)},uLightCount:{value:0},uLampShow:{value:0},uDark:{value:0},uFlash:{value:0},uFlashDir:{value:new t(1,0)}},l=`
 uniform vec4 uLights[${a}];
 uniform vec3 uLightCols[${a}];
 uniform int uLightCount;
