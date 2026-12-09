@@ -1,4 +1,4 @@
-import{a5 as vt,a1 as wt,a6 as gt,Y as xt,f as Ie,q as Le,X as yt,a7 as bt,l as he,S as Ne,a8 as Be,a9 as kt,V as b,a as He,J as qe,aa as Ue,e as Mt,F as St,z as ke,K as zt,w as Ve}from"./three-DHIFUpHP.js";import{c as R,l as X,a as Tt,s as Z}from"./index-DPDDHJ0A.js";import{l as Ct,L as Wt,M as At}from"./lights-DFMUBN1i.js";const Dt=`uniform float uTime;
+import{a5 as vt,a1 as wt,a6 as gt,Y as xt,f as Ie,q as Le,X as yt,a7 as bt,l as he,S as Ne,a8 as Be,a9 as kt,V as b,a as He,J as qe,aa as Ue,e as Mt,F as St,z as ke,K as zt,w as Ve}from"./three-DHIFUpHP.js";import{c as R,l as X,a as Tt,s as Z}from"./index-DCXa8P_X.js";import{l as Ct,L as Wt,M as At}from"./lights-DFMUBN1i.js";const Dt=`uniform float uTime;
 // Game: the middle of the sea's mesh, which goes with the eye so the sea never ends; the swell itself stays where it is in the world.
 uniform vec2 uSeaCentre;
 uniform vec3 uSunDir;
